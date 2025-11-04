@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container{
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #ced8ff;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+}
+
+.app-header {
+  background: linear-gradient(90deg, rgb(12,20,36) 0%, rgb(24, 36, 59) 100%);
+  color: #fff;
+  padding: 0.5rem 0 0 0; /* Reduced vertical padding for half height */
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1);
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 0 0 1rem 1rem;
+}
+
+.app-header a{
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.app-main {
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-section {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 24px rgba(99, 102, 241, 0.08);
+  text-align: center;
+  max-width: 480px;
+  margin: 2rem auto;
+}
+
+.welcome-section h2 {
+  font-size: 2rem;
+  color: #6366f1;
+  margin-bottom: 1rem;
+}
+
+.welcome-section p {
+  font-size: 1.1rem;
+  color: #374151;
+  margin-bottom: 1.5rem;
+}
+
+.logo-img {
+  width: 80px;
+  margin-top: 1rem;
+  filter: drop-shadow(0 2px 8px rgb(12,20,36));
+}
+
+.app-footer {
+  background: rgb(12,20,36);
+  color: #fff;
+  text-align: center;
+  padding: 0;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  box-shadow: 0 -2px 8px rgba(99, 102, 241, 0.07);
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.header-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+
+.header-nav {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: #fff;
+  background: rgb(12,20,36);
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+}
+
+.nav-link:hover {
+  background: rgb(34, 51, 85);
+  color: #fff;
+}

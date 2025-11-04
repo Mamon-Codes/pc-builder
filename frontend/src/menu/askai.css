@@ -1,0 +1,226 @@
+/* askai.css */
+
+/* --- General Styles and Layout --- */
+.askai-main {
+  /* Use a subtle light background, maybe a very faint off-white or light gray */
+  background-color: #f7f9fc;
+  min-height: calc(100vh - 60px); /* Adjust based on Header height */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Start content at the top */
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.generator-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  /* Soft, clean shadow for a lifted effect */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08), 0 4px 8px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+/* --- Typography --- */
+.generator-container h1 {
+  font-size: 2.2rem;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.generator-container p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+/* --- Form Styling --- */
+.build-form button {
+  padding: 14px 25px;
+  /* UPDATED: Applying the requested dark linear gradient background */
+  background: linear-gradient(90deg, rgb(12, 20, 36) 60%, #1a233a 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s, box-shadow 0.2s;
+  margin-top: 10px;
+}
+
+.build-form button:hover:not(:disabled) {
+  /* Increase opacity or slight color shift on hover */
+  opacity: 0.9;
+  /* Keeping a professional shadow effect */
+  box-shadow: 0 6px 15px rgba(12, 20, 36, 0.4); 
+}
+
+.build-form button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.build-form button:disabled {
+  /* Disabled state remains light gray for contrast against the dark background */
+  background-color: #cccccc;
+  background-image: none; /* Override the gradient when disabled */
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.9;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #333;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: #fafafa;
+  /* Remove default arrows/spinners on number input */
+  -moz-appearance: textfield;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #4c8aff; /* A pleasant, bright blue */
+  box-shadow: 0 0 0 3px rgba(76, 138, 255, 0.2);
+  outline: none;
+  background-color: #ffffff;
+}
+
+/* Remove up/down arrows from number input for better aesthetics */
+.form-group input::-webkit-outer-spin-button,
+.form-group input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* --- Button Styling --- */
+.build-form button {
+  padding: 14px 25px;
+  background-color: #007bff; /* Primary action color */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s, box-shadow 0.2s;
+  margin-top: 10px;
+}
+
+.build-form button:hover:not(:disabled) {
+  background-color: #0056b3;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.build-form button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.build-form button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+/* --- Result and Status Styling --- */
+.result-container {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eeeeee;
+  text-align: left;
+}
+
+.error-message {
+  color: #dc3545; /* Red for errors */
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.build-result {
+  background-color: #f0f8ff; /* Very light blue for the result area */
+  border: 1px solid #d0e8ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.build-result h3 {
+  color: #007bff;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #b3d9ff;
+  padding-bottom: 8px;
+}
+
+/* Pre tag for formatted output */
+.build-result pre {
+  white-space: pre-wrap; /* Ensures text wraps if it's too long */
+  word-break: break-word;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+  background-color: transparent; /* Match container background */
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* --- Loading Indicator Animation --- */
+.loading-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: #007bff;
+  border-radius: 50%;
+  animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.dot:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.dot:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
